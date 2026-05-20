@@ -1,0 +1,1 @@
+vless://633278dd-f8d5-4386-86a5-89ec449e4b50@rout.ardor-cloud.ru:443?type=grpc&security=reality&pbk=023_468zMvS0ddFwITNF3rJOe6r6MvnDf4RBLAH9hjs&sni=m.vk.com&sid=84ba23f147ad7b95&encryption=none#%F0%9F%87%B5%F0%9F%87%B1%20%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80
